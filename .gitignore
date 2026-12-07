@@ -1,0 +1,11 @@
+
+*
+!*/
+!.gitignore
+!*.py
+!*.ipynb
+
+report/
+reports/
+.ipynb_checkpoints/
+!/README.md
